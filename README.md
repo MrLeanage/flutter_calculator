@@ -4,6 +4,10 @@
 
 A basic calculator built with Flutter Material widgets and stateful Dart logic.
 
+## Project Purpose
+
+Provide a simple mobile interface for everyday arithmetic while demonstrating Flutter widget composition, state handling and calculator interaction.
+
 ## Features
 - Addition, subtraction, multiplication and division.
 - Decimal input, double-zero button, clear and equals.
